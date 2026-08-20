@@ -1,0 +1,32 @@
+# 构建目录
+build/
+debug/
+release/
+out/
+
+# 大文件类型
+*.dll
+*.exe
+*.gguf
+*.lib
+*.obj
+*.pdb
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# QT特定文件
+Makefile
+Makefile.*
+object_script.*
+*.user
+*.autosave
+.qmake.stash
+*.pro.user
+
+# IDE文件
+.vs/
+.vscode/
+.idea/

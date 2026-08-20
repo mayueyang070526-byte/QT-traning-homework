@@ -1,0 +1,5 @@
+onnxruntime
+pillow
+numpy
+torch==2.5.1
+facenet-pytorch

@@ -1,0 +1,16 @@
+# Virtual environments
+venv/
+venv311/
+.env/
+__pycache__/
+*.pyc
+
+# Local test outputs
+*.jpg
+*.png
+*.npy
+*.json
+
+# ONNX runtime caches
+*.onnx_data/
+*.onnx.cache/
